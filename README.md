@@ -6,7 +6,6 @@
 
 [![Изтегли програмата](https://img.shields.io/badge/Изтегли-Windows%20EXE-blue?style=for-the-badge&logo=windows)](https://github.com/perezbg/daisy-printer/releases/latest)
 
-В секцията **Assets** изтеглете файла `Fiscal Printer EUR.exe`.
 
 ## Основни възможности
 
